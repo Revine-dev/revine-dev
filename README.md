@@ -8,7 +8,7 @@
 
 ## 👋 About
 
-Full stack developer with 8+ years of experience, certified in Full Stack Web & Mobile Development. I build, ship, and maintain web apps, APIs, and mobile products—from initial scoping to CI/CD, testing, and production support.
+Full stack developer with 8+ years of experience, certified in Full Stack Web & Mobile Development. I build, ship, and maintain web apps, APIs, and mobile products, from initial scoping to CI/CD, testing, and production support.
 
 ---
 
